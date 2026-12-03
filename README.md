@@ -69,3 +69,12 @@ Data Visualisation and Dashboard Design
 Business Insight Generation
 
 Domain Knowledge: Electrical Distribution Systems, Transformer Loading, Energy Loss Analysis, Power.
+
+## Power BI Dashboard
+
+### Executive Overview
+![Executive Overview](Executive_overview.png.png)
+
+### Transformer Performance
+![Transformer Performance](Transformer_Performance.png.png)
+
