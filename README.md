@@ -78,3 +78,13 @@ Domain Knowledge: Electrical Distribution Systems, Transformer Loading, Energy L
 ### Transformer Performance
 ![Transformer Performance](Transformer_Performance.png.png)
 
+## Excel Data Cleaning
+
+The dataset was cleaned and validated using Microsoft Excel.
+
+Key tasks:
+- Checked missing values and duplicates
+- Validated data types and date formats
+- Checked numeric values and data quality
+- Prepared datasets for PostgreSQL analysis
+
